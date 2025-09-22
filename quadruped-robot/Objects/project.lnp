@@ -1,0 +1,13 @@
+".\Objects\main.obj",
+".\Objects\voice_mode.obj",
+".\Objects\BUZZER.obj",
+".\Objects\Delay.obj",
+".\Objects\GPIO.obj",
+".\Objects\NVIC.obj",
+".\Objects\UART.obj",
+".\Objects\UART_Isr.obj",
+".\Objects\STC8H_PWM.obj",
+".\Objects\STC8H_PWM_Isr.obj" 
+TO ".\Objects\project" Rtx51Tiny 
+PRINT(".\Listings\project.m51") RAMSIZE(256) 
+DISABLEWARNING (16) 

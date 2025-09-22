@@ -1,0 +1,62 @@
+C51 COMPILER V9.60.7.0   MAIN                                                              09/18/2025 21:43:19 PAGE 1   
+
+
+C51 COMPILER V9.60.7.0, COMPILATION OF MODULE MAIN
+OBJECT MODULE PLACED IN .\Objects\main.obj
+COMPILER INVOKED BY: D:\Programs\STM32Tools\Keil_v5\C51\BIN\C51.EXE User\main.c OPTIMIZE(8,SPEED) BROWSE INCDIR(.\Driver
+                    -;.\Lib) DEBUG OBJECTEXTEND PRINT(.\Listings\main.lst) TABS(2) OBJECT(.\Objects\main.obj)
+
+line level    source
+
+   1          #include "voice_mode.h"
+   2          #include "BUZZER.h"
+   3          #include "RTX51TNY.h"
+   4          
+   5          #define TASK_MAIN  0
+   6          #define TASK_BUZZER  1
+   7          #define TASK_VOICE  2
+   8          
+   9          
+  10          void main_task() _task_ TASK_MAIN {
+  11   1      
+  12   1         BUZZER_Init();
+  13   1         Voice_Connect_Init();
+  14   1        
+  15   1         os_create_task(TASK_BUZZER);
+  16   1         os_create_task(TASK_VOICE);
+  17   1      
+  18   1         os_delete_task(0);
+  19   1      }
+  20          
+  21          void buzzer_task() _task_ TASK_BUZZER{
+  22   1        
+  23   1          while(1) {
+  24   2            
+  25   2              BUZZER_Play_Music();
+  26   2              break;
+  27   2      
+  28   2          }
+  29   1      }
+  30          
+  31          void voice_task() _task_ TASK_VOICE{
+  32   1        
+  33   1          while(1) {
+  34   2            
+  35   2              Voice_Receive();
+  36   2              os_wait2(K_TMO,4);
+  37   2          }
+  38   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     36    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)
