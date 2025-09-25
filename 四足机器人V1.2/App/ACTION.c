@@ -150,28 +150,28 @@ void Action_Retreat()
     for(j=0; j<3; j++) 
 	{
         //向后 右脚先行
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(4, 45+i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(0, 45-i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(6, 135+i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(2, 135-i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(4, 90-i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(0, 0+i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(6, 180-i);
 			os_wait2(K_TMO, 1);
@@ -179,28 +179,28 @@ void Action_Retreat()
             os_wait2(K_TMO, 1);
         }
         //左脚先行
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(6, 135-i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(2, 135+i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(4, 45-i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(0, 45+i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(6, 90+i);
 			os_wait2(K_TMO, 1);
             Set_X_PWM(2, 180-i);
             os_wait2(K_TMO, 1);
         }
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(4, 0+i);
 			os_wait2(K_TMO, 1);
@@ -218,28 +218,28 @@ void Action_Left()
 	u8 i;
     Action_Mode_Move_Init();
     //向左
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(2, 135+i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(6, 135+i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(0, 45-i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(4, 45-i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(2, 180-i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(6, 180-i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(0, 0+i);
 		os_wait2(K_TMO, 1);
@@ -254,28 +254,28 @@ void Action_Right()
 	u8 i;
     Action_Mode_Move_Init();
 	//向右
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(0, 45-i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(4, 45-i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(2, 135+i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(6, 135+i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(0, 0+i);
 		os_wait2(K_TMO, 1);
         Set_X_PWM(4, 0+i);
         os_wait2(K_TMO, 1);
     }
-    for(i=1; i<=45; i++) 
+    for(i=1; i<=35; i++) 
 	{
         Set_X_PWM(2, 180-i);
 		os_wait2(K_TMO, 1);
@@ -413,7 +413,7 @@ void Action_Spin_Right()
     for(j=0; j<5; j++) 
 	{
         //左前脚先行  2 左前 6右后
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(2, 135+i);
 			os_wait2(K_TMO, 1);
@@ -422,7 +422,7 @@ void Action_Spin_Right()
         }
         os_wait2(K_TMO, 1);
         //右脚  0右前 4 左后
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(0, 45-i);
 			os_wait2(K_TMO, 1);
@@ -432,7 +432,7 @@ void Action_Spin_Right()
         os_wait2(K_TMO, 1);
 
         //左脚  2 左前 6右后
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(2, 180-i);
 			os_wait2(K_TMO, 1);
@@ -442,7 +442,7 @@ void Action_Spin_Right()
         os_wait2(K_TMO, 1);
 
         //右脚  0右前 4 左后
-        for(i=1; i<=45; i++) 
+        for(i=1; i<=35; i++) 
 		{
             Set_X_PWM(0, 0+i);
 			os_wait2(K_TMO, 1);

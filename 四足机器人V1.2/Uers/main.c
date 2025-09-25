@@ -285,7 +285,7 @@ void task_OLED () _task_ TASK_OLED
 			{
 				OLED_DrawBMP(0,0,128,64,BMP16);
 				os_wait2(K_TMO,100);
-				OLED_DrawBMP(0,0,128,64,BMP4);
+				OLED_DrawBMP(0,0,128,64,BMP2);
 				os_wait2(K_TMO,100);
 			}
 			//蓝牙或语音发送数据0x04：右转
@@ -293,9 +293,8 @@ void task_OLED () _task_ TASK_OLED
 			{
 				OLED_DrawBMP(0,0,128,64,BMP16);
 				os_wait2(K_TMO,100);
-				OLED_DrawBMP(0,0,128,64,BMP2);
+				OLED_DrawBMP(0,0,128,64,BMP4);
 				os_wait2(K_TMO,100);
-				
 			}
 			//蓝牙或语音发送数据0x05：起立
 			else if(BT_Dat==0x05)
